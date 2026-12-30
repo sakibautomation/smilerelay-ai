@@ -1,0 +1,8 @@
+Fictional scenario,Expected appointment status,Expected communication outcome,Observed result,Pass fail or not tested,Test owner
+Delivered no reply,Scheduled unchanged,Delivery recorded separately,,,
+Patient confirms existing visit,Scheduled visit confirmation recorded if supported,Reply recorded or staff task,,,
+Patient requests different time,Original appointment remains scheduled,Reschedule review task,,,
+Reception changes appointment,New appointment time saved,Obsolete reminders suppressed,,,
+Repeated event,Appointment unchanged,No duplicate task or reminder,,,
+Failed delivery,Appointment unchanged,Delivery exception for staff review,,,
+Contact opts out,Appointment unchanged,Future prohibited messages suppressed,,,
